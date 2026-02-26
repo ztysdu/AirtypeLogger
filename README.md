@@ -9,3 +9,19 @@ This repository contains the official implementation of **AirtypeLogger**. The i
 3. **Keystroke Inference**: A module that infers the keystrokes.
 
 Each component is contained in its own subfolder, with a `README.md` file that provides instructions for training and testing **AirtypeLogger**.
+
+## Lines of Code Statistics
+
+| Module | File | Lines |
+|--------|------|------:|
+| Keystroke Inference | `dataset.py` | 193 |
+| Keystroke Inference | `keyboard_inference_model.py` | 85 |
+| Keystroke Inference | `noise_distribution.py` | 16 |
+| Keystroke Inference | `test_105.py` | 88 |
+| Keystroke Inference | `test_angle.py` | 81 |
+| Keystroke Inference | `train.py` | 90 |
+| Keystroke Inference | `train_data_prepare.py` | 40 |
+| **Keystroke Inference Total** | | **593** |
+| Preprocessing | `anno.py` | 157 |
+| Preprocessing | `plot_heatmap.py` | 105 |
+| **Preprocessing Total** | | **262** |
